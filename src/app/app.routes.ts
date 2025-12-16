@@ -22,7 +22,7 @@ export const routes: Routes = [
       {
         path: 'favorites',
         component: FavoritesListComponent,
-        data: { label: 'Favoris' }
+        data: { label: 'Favorites' }
       },
       {
       path: 'jobs/:id',

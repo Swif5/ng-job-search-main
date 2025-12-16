@@ -14,10 +14,10 @@
       </div>
     </div>
     <div class="col-rating" [id]="'star-' + job.id">
-      <div *ngIf="isFavoriteSignal(); else elseBlock" >
+      <div *ngIf="isFavoriteSignal(); else notFavorite" >
         <span class="icon-star active" (click)="removeFavorites(job)"></span>
       </div>
-      <ng-template #elseBlock>
+      <ng-template #notFavorite>
         <span class="icon-star" (click)="addFavorites(job)"></span>
       </ng-template>
     </div>
