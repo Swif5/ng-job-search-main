@@ -1,0 +1,12 @@
+<div *ngIf="jobData">
+  <div>
+    <b>Publish date: </b>{{jobData.publishDate}}
+  </div>
+  <div><b>Location: </b>{{jobData.location}}</div>
+  <div><b>Reference: </b>{{jobData.reference}}</div>
+  <div><b>Description: </b>
+    <div [innerHTML]="jobData.description"></div>
+  </div>
+</div>
+
+

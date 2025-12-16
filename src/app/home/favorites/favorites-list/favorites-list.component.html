@@ -1,0 +1,11 @@
+<div *ngIf="isFavoriteListEmpty(); else favoriteListNotEmpty">
+NO FAVORITES SELECTED
+</div>
+<ng-template #favoriteListNotEmpty>
+   <ul>
+      <app-favorites-details
+        *ngFor="let favorite of allFavorites()"
+        [favorite]="favorite">
+      </app-favorites-details>
+  </ul>
+</ng-template>

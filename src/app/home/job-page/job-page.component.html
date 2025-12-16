@@ -1,0 +1,14 @@
+<div class="row">
+  <button [routerLink]="['/jobs']"> BACK </button>
+</div>
+<div class="row">
+  <app-job-page-header
+    [jobData]="jobData()"
+  ></app-job-page-header>
+</div>
+<div class="row">
+  <app-job-page-content
+    [jobData]="jobData()"
+  ></app-job-page-content>
+</div>
+

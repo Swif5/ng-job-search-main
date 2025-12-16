@@ -1,0 +1,8 @@
+<ul>
+  <app-jobs-description
+    *ngFor="let job of allJobs()"
+    [job]="job"
+    (addFavorite)="addFavorites($event)"
+    (removeFavorite)="removeFavorites($event)">
+  </app-jobs-description>
+</ul>

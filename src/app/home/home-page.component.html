@@ -1,0 +1,18 @@
+<div class="row">
+  <h1>Find your Job</h1>
+</div>
+
+<nav class="tabs">
+  <a
+    *ngFor="let tab of tabs"
+    [routerLink]="tab.path"
+    routerLinkActive="active-tab"
+    class="tab-link"
+  >
+    {{ tab.label }}
+  </a>
+</nav>
+
+<div class="tab-content">
+  <router-outlet></router-outlet>
+</div>

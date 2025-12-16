@@ -1,0 +1,15 @@
+<div class="row" *ngIf="favorite">
+  <div class="col-image">
+  <img src="{{favorite.companyLogo}}" width="60" height="40"/>
+  </div>
+
+  <div class="col-info">
+    <div class="description-main">
+      <a [routerLink]="['/jobs', favorite.id]"> {{ favorite.title}}</a>
+    </div>
+
+    <div class="description-secondary">
+      Company: {{ favorite.companyName }} Reference:{{ favorite.reference }}
+    </div>
+  </div>
+</div>

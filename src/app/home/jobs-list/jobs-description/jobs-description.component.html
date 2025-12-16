@@ -1,0 +1,26 @@
+
+  <div class="row">
+    <div class="col-image">
+    <img src="{{job.companyLogo}}" width="60" height="40"/>
+    </div>
+
+    <div class="col-info">
+      <div class="description-main">
+        <a [routerLink]="['/jobs', job.id]"> {{ job.title}}</a>
+      </div>
+
+      <div class="description-secondary">
+        Company: {{ job.companyName }} Reference:{{ job.reference }}
+      </div>
+    </div>
+    <div class="col-rating" [id]="'star-' + job.id">
+      <div *ngIf="isFavoriteSignal(); else elseBlock" >
+        <span class="icon-star active" (click)="removeFavorites(job)"></span>
+      </div>
+      <ng-template #elseBlock>
+        <span class="icon-star" (click)="addFavorites(job)"></span>
+      </ng-template>
+    </div>
+  </div>
+
+

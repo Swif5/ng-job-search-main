@@ -1,0 +1,10 @@
+<div class="row" *ngIf="jobData">
+  <img src="{{jobData.companyLogo}}" width="60" height="40"/>
+  <div class="row title">
+    {{jobData.companyName}} - {{ jobData.title}}
+  </div>
+  <div class="row subtitle">
+    <div>{{jobData.types}}</div>
+    <div [innerHTML]="jobData.industries"></div>
+  </div>
+</div>
